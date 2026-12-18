@@ -126,9 +126,3 @@ Run provided SQL tables.
 🔹 Build a machine learning model to forecast prices
 🔹 Compare more companies (AAPL, AMZN, NVDA)
 🔹 Add portfolio optimization using Modern Portfolio Theory
-
-## 📬 Contact
-*If you liked this project, feel free to connect!*
-
-#### LinkedIn: https://www.linkedin.com/in/asadali-iitp
-#### GitHub: [your profile link](https://github.com/asadaliiitp)
